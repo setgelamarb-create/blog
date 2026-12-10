@@ -20,7 +20,7 @@ export default function ProjectsPage() {
             <img src="https://images.unsplash.com/photo-1666242634613-d541b5fb4943?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Hotel Management" className="w-full h-full object-cover" />
           </div>
           <h3 className="text-xl font-bold flex justify-between items-center hover:underline cursor-pointer">
-            User Experience Design Dashboard Hotel Management <span>&nearr;</span>
+            User Experience Design Dashboard Hotel Management <span>↗</span>
           </h3>
           <p className="text-gray-400 text-sm leading-relaxed">
             In the context of user experience (UX) design, a hotel management dashboard should be designed with the needs and goals of the hotel staff in mind. This means creating a clear and intuitive interface that allows staff to easily access and use the various tools and features of the dashboard.
@@ -39,7 +39,7 @@ export default function ProjectsPage() {
             <img src="https://images.unsplash.com/photo-1647054336558-d65a5780f3a2?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Policy Making" className="w-full h-full object-cover" />
           </div>
           <h3 className="text-xl font-bold flex justify-between items-center hover:underline cursor-pointer">
-            Bring of User Experience Design to Policy Making, How to Impact Society <span>&nearr;</span>
+            Bring of User Experience Design to Policy Making, How to Impact Society <span>↗</span>
           </h3>
           <p className="text-gray-400 text-sm leading-relaxed">
             User experience (UX) design is a discipline that focuses on creating products and services that are easy to use, efficient, and enjoyable for users. In the context of policy making, UX design can be used to create policies that are effective.
@@ -57,7 +57,7 @@ export default function ProjectsPage() {
             <img src="https://images.unsplash.com/photo-1532152671915-9a96f1a1c125?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Bringing Design Process to Teams" className="w-full h-full object-cover" />
           </div>
           <h3 className="text-2xl font-bold flex justify-between items-center hover:underline cursor-pointer">
-            UX review presentations | Bringing Design Process to Teams, How to Solve User Problems with Data & Inclusive Collaboration Designons <span>&nearr;</span>
+            UX review presentations | Bringing Design Process to Teams, How to Solve User Problems with Data & Inclusive Collaboration Designons <span>↗</span>
           </h3>
           <p className="text-gray-400 text-sm leading-relaxed">
             There are many different design processes that can be followed when creating a hotel management dashboard. Here are some tips for bringing a design process to teams and using data and inclusive collaboration to solve user problems.
@@ -77,7 +77,7 @@ export default function ProjectsPage() {
             <img src="https://images.unsplash.com/photo-1622126128210-9eed44cfde29?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Icon Package" className="w-full h-full object-cover" />
           </div>
           <h3 className="text-xl font-bold flex justify-between items-center hover:underline cursor-pointer">
-            Icon Package of Slin Icon <span>&nearr;</span>
+            Icon Package of Slin Icon <span>↗</span>
           </h3>
           <p className="text-gray-400 text-sm leading-relaxed">
             An icon package is a collection of icons that can be used in various design projects, such as website design, app development, and graphic design.
@@ -96,7 +96,7 @@ export default function ProjectsPage() {
             <img src="https://plus.unsplash.com/premium_photo-1698117059857-afdb96271acc?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="UX Review" className="w-full h-full object-cover" />
           </div>
           <h3 className="text-xl font-bold flex justify-between items-center hover:underline cursor-pointer">
-            UX review presentations <span>&nearr;</span>
+            UX review presentations <span>↗</span>
           </h3>
           <p className="text-gray-400 text-sm leading-relaxed">
             How do you create compelling presentations that wow your colleagues and impress your managers?
