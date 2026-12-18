@@ -3,3 +3,4 @@ node_modules/
 .subscribers/
 .env*
 .DS_Store
+/AGENTS.md
